@@ -4,6 +4,19 @@ Every version of Cilevi that reached the Microsoft Store, newest first. The Stor
 
 Cilevi for Mac is waiting for Apple's review. Its notes will start here once it is in the Mac App Store.
 
+## Cilevi 2.6.3, 7 December 2026
+
+- A pause can no longer go unnoticed. Every pause and every resume plays a short sound and shows a notice at the top of the screen for a few seconds, and a recording left paused reminds you every two minutes. The notice never ends up in your video.
+- When a recording that was paused for 30 seconds or more opens in the Studio, Cilevi tells you how long it was paused and how much was recorded.
+- The pause shortcut is now **Ctrl+F10** instead of F10, so a stray key press in a game no longer pauses the recording. If you chose your own pause key in **Keyboard shortcuts**, it stays.
+
+## Cilevi 2.6.2, 10 November 2026
+
+- When you stop recording, the take now opens straight in the Studio with its automatic zoom already applied, instead of opening a folder first. **Menu > Show recording in folder** finds the original file, and **Menu > Delete this recording** throws a bad take away.
+- The welcome offer window and the sample project no longer hold back a new recording. If you choose to stay in a project with unsaved changes, the new recording waits in its library.
+- Record again with a project open and Cilevi asks whether the new recording joins that project, at the end of its timeline, or starts a new one.
+- Trial copies now also report how many minutes Cilevi was in use, not only how long it was open. The updated privacy policy is shown once for your agreement.
+
 ## Cilevi 2.6.1, 8 November 2026
 
 - Recordings now open at their full length. The last second is no longer cut off in the Studio and in exports, and the end of a take no longer freezes.
